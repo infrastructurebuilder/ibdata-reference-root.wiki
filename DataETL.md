@@ -79,11 +79,9 @@ If we need to test changes for the new months worth of code, we can reload data 
 
 ### That's just a backup
 
-Yes.  An immutable copy of any generative artifact is "just a backup".  But it's a backup that has rules applied to it, and strict naming conventions.  The issue with restoration is one of a single point of contact (the M-* artifacts).  The process of generating any given artifact is the production of a backup, but only within the context of the generative process. If the process is ad hoc, then it's technically impossible to repeat it with integrity.
+Yes.  An immutable copy of any generative artifact is "just a backup".  And a soufflé is just eggs, bro.  
 
-
-
-
+But it's a backup that has rules applied to it, and strict naming conventions.  The issue with restoration is one of a single point of contact (the M-* artifacts).  The process of generating any given artifact is the production of a backup, but only within the context of the generative process. If the process is ad hoc, then it's technically impossible to repeat it with integrity.
 
 
  
